@@ -1,4 +1,4 @@
-#config.yaml
+# config.yaml
 
 Pour de déclarer les paramètres de base de votre application.
 
